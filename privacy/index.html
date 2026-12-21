@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | DottedEyeSales LLC</title>
-<meta name="description" content="Privacy Policy for DottedEyeSales LLC, including RowToCal and LabelBench: what data we access, how it is used and stored, and how to contact us.">
+<meta name="description" content="Privacy Policy for DottedEyeSales LLC, including RowToCal, LabelBench, and SKUBench: what data we access, how it is used and stored, and how to contact us.">
 <meta name="theme-color" content="#0F172A">
 <link rel="canonical" href="https://dottedeyesales.com/privacy">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DottedEyeSales LLC">
 <meta property="og:title" content="Privacy Policy | DottedEyeSales LLC">
-<meta property="og:description" content="Privacy Policy for DottedEyeSales LLC, including RowToCal and LabelBench: what data we access, how it is used and stored, and how to contact us.">
+<meta property="og:description" content="Privacy Policy for DottedEyeSales LLC, including RowToCal, LabelBench, and SKUBench: what data we access, how it is used and stored, and how to contact us.">
 <meta property="og:image" content="https://dottedeyesales.com/assets/apple-touch-icon.png">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -65,7 +65,7 @@
   </nav>
   <article class="prose">
 <h2 id="1-overview">1. Overview</h2>
-<p>DottedEyeSales LLC builds self-serve digital utilities—including <strong>RowToCal</strong> (Google Workspace add-on) and <strong>LabelBench</strong> (Shopify app). We design our tools around strict data minimization: we access only the data needed to perform the action you request, we do not sell user data, and we do not use your data for advertising or AI model training.</p>
+<p>DottedEyeSales LLC builds self-serve digital utilities—including <strong>RowToCal</strong> (Google Workspace add-on), <strong>LabelBench</strong> (Shopify Admin app), and <strong>SKUBench</strong> (Shopify Admin app). We design our tools around strict data minimization: we access only the data needed to perform the action you request, we do not collect end-customer personal data (PII) in our Shopify apps, we do not sell user data, and we do not use your data for advertising or AI model training.</p>
 <h2 id="2-information-we-collect-and-how-we-use-it">2. Information We Collect and How We Use It</h2>
 <h3 id="a-rowtocal-google-workspace-add-on">A. RowToCal (Google Workspace Add-on)</h3>
 <ul>
@@ -85,25 +85,35 @@
 </ul>
 </li>
 </ul>
-<h3 id="b-labelbench-shopify-app">B. LabelBench (Shopify App)</h3>
+<h3 id="b-labelbench-shopify-admin-app">B. LabelBench (Shopify Admin App)</h3>
 <ul>
 <li><strong>What we access via Shopify APIs:</strong><ul>
 <li>Store metadata (shop domain, store name, currency, timezone) and product/variant, inventory, and location data (via Shopify scopes <code>read_products</code>, <code>read_inventory</code>, and <code>read_locations</code> only) strictly as required to generate printable barcode and product labels (Avery 5167, thermal rolls, and PO batches).</li>
-<li><strong>Protected Customer Data:</strong> LabelBench is designed to operate without accessing end-customer personal data (PII). If any merchant workflow ever requires optional customer fields, we will request only the minimum approved scope and disclose it here.</li>
+<li><strong>Zero Protected Customer Data &amp; Zero Storefront Code:</strong> LabelBench operates strictly inside Shopify Admin without storefront scripts/extensions and without accessing end-customer personal data (PII).</li>
 </ul>
 </li>
 <li><strong>Storage &amp; Retention:</strong> We store your shop domain, encrypted OAuth access tokens, app settings/label templates, and Shopify subscription status. Product catalog data used to render labels is fetched on demand and not retained beyond transient caching/PDF generation.</li>
-<li><strong>Mandatory Shopify Privacy Webhooks:</strong> LabelBench implements Shopify&#39;s mandatory compliance webhooks (<code>customers/data_request</code>, <code>customers/redact</code>, and <code>shop/redact</code>). When you uninstall LabelBench, we revoke active sessions and purge store configuration data upon receiving Shopify&#39;s <code>shop/redact</code> webhook (within 48 hours of the 48-hour post-uninstall window) or earlier upon written request.</li>
+<li><strong>Mandatory Shopify Privacy Webhooks:</strong> LabelBench implements Shopify&#39;s mandatory compliance webhooks (<code>customers/data_request</code>, <code>customers/redact</code>, and <code>shop/redact</code>) plus <code>app/uninstalled</code>. When you uninstall LabelBench, we revoke active sessions and purge store configuration data upon receiving Shopify&#39;s <code>shop/redact</code> webhook (within 48 hours of the 48-hour post-uninstall window) or earlier upon written request.</li>
 </ul>
-<h3 id="c-website-billing-and-support">C. Website, Billing, and Support</h3>
+<h3 id="c-skubench-shopify-admin-app">C. SKUBench (Shopify Admin App)</h3>
 <ul>
-<li><strong>Billing:</strong> Payments for RowToCal are processed by <strong>Stripe</strong>; we never receive or store full credit card numbers. Payments for LabelBench are processed by <strong>Shopify</strong>.</li>
+<li><strong>What we access via Shopify APIs:</strong><ul>
+<li>Store metadata (shop domain) and product/variant catalog data (product titles, types, vendors, variant option values, SKUs, and barcodes via Shopify scopes <code>read_products</code> and <code>write_products</code> only) strictly as required to audit duplicate SKUs, generate dry-run previews, and apply merchant-approved SKU/barcode updates.</li>
+<li><strong>Zero Protected Customer Data &amp; Zero Storefront Code:</strong> SKUBench operates strictly inside Shopify Admin with zero storefront footprint and does not request or access any end-customer personal data (PII), order data, or checkout data.</li>
+</ul>
+</li>
+<li><strong>Storage &amp; Retention:</strong> We store your shop domain, encrypted OAuth access tokens, saved SKU rule configurations, batch audit/rollback metadata (so you can revert a batch or download a pre-write CSV snapshot), and Shopify subscription status.</li>
+<li><strong>Mandatory Shopify Privacy Webhooks:</strong> SKUBench implements Shopify&#39;s mandatory compliance webhooks (<code>customers/data_request</code>, <code>customers/redact</code>, and <code>shop/redact</code>) plus <code>app/uninstalled</code>. Upon uninstall and receipt of Shopify&#39;s <code>shop/redact</code> webhook (or earlier upon written request), all stored shop settings, tokens, and rollback snapshots are permanently purged.</li>
+</ul>
+<h3 id="d-website-billing-and-support">D. Website, Billing, and Support</h3>
+<ul>
+<li><strong>Billing:</strong> Payments for RowToCal are processed by <strong>Stripe</strong>; we never receive or store full credit card numbers. Payments for LabelBench and SKUBench are processed exclusively by <strong>Shopify</strong> via the Shopify Billing API.</li>
 <li><strong>Support Emails:</strong> When you email <code>support@dottedeyesales.com</code>, we retain your message and contact information to resolve your request and maintain support records.</li>
 </ul>
 <h2 id="3-how-we-share-information">3. How We Share Information</h2>
 <p>We do not sell, rent, or trade your personal information. We share information only with:</p>
 <ul>
-<li><strong>Infrastructure &amp; Payment Subprocessors:</strong> Stripe (billing for RowToCal), Shopify (app platform &amp; billing for LabelBench), Google Cloud / Google Workspace (runtime for RowToCal), GitHub Pages (static site hosting), GoDaddy (DNS), Cloudflare (RowToCal license-validation Worker/KV for <code>api.dottedeyesales.com</code>), and our LabelBench application host (Render) and email provider, strictly under contractual confidentiality and security obligations.</li>
+<li><strong>Infrastructure &amp; Payment Subprocessors:</strong> Stripe (billing for RowToCal), Shopify (app platform &amp; billing for LabelBench and SKUBench), Google Cloud / Google Workspace (runtime for RowToCal), GitHub Pages (static site hosting), GoDaddy (DNS), Cloudflare (RowToCal license-validation Worker/KV for <code>api.dottedeyesales.com</code>), Render (application hosting for LabelBench and SKUBench), and our email provider, strictly under contractual confidentiality and security obligations.</li>
 <li><strong>Legal Requirements:</strong> Where required by law, subpoena, or to protect rights and safety.</li>
 <li><strong>Business Transfers:</strong> In connection with a merger, reorganization, change in ownership, or sale of assets, provided the receiving entity honors this Privacy Policy.</li>
 </ul>
@@ -112,7 +122,7 @@
 <h2 id="5-data-retention-and-deletion">5. Data Retention and Deletion</h2>
 <ul>
 <li><strong>RowToCal:</strong> Event and sheet content is not stored on our servers. You may revoke Google OAuth access at any time via your <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>. To delete your license/support record, email <code>support@dottedeyesales.com</code>.</li>
-<li><strong>LabelBench:</strong> Uninstalling the app stops API access immediately, and shop data is purged per Shopify&#39;s <code>shop/redact</code> workflow.</li>
+<li><strong>LabelBench &amp; SKUBench:</strong> Uninstalling either app stops API access immediately, and all shop data (including SKUBench rules and rollback snapshots) is purged per Shopify&#39;s <code>shop/redact</code> workflow.</li>
 <li><strong>Billing Records:</strong> Transaction and tax records are retained as required by applicable accounting and tax laws.</li>
 </ul>
 <h2 id="6-your-privacy-rights">6. Your Privacy Rights</h2>
@@ -139,6 +149,7 @@
         <h2>Products</h2>
         <ul>
           <li><a href="/labelbench">LabelBench for Shopify</a></li>
+          <li><a href="/skubench">SKUBench for Shopify</a></li>
           <li><a href="/rowtocal">RowToCal for Google Sheets</a></li>
         </ul>
       </div>

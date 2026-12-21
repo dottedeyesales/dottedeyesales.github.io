@@ -59,7 +59,8 @@ code{font-family:var(--mono);font-size:.88em;background:var(--tint);border:1px s
 .hero-stack{display:grid;gap:1rem}
 .hero-chip{display:flex;align-items:center;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;box-shadow:0 10px 30px -18px rgba(15,23,42,.25);text-decoration:none;color:inherit}
 .hero-chip:hover{border-color:var(--line-strong)}
-.hero-chip:nth-child(2){margin-left:2.25rem}
+.hero-chip:nth-child(2){margin-left:1.5rem}
+.hero-chip:nth-child(3){margin-left:3rem}
 .hero-chip img{width:64px;height:64px;border-radius:15px;flex:none}
 .hero-chip strong{display:block;color:var(--ink);font-size:1.08rem}
 .hero-chip span{display:block;font-size:.92rem;color:var(--muted);line-height:1.4}
@@ -71,11 +72,15 @@ code{font-family:var(--mono);font-size:.88em;background:var(--tint);border:1px s
 .band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 
 /* Product cards */
-.products{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;align-items:stretch}
+/* Three-card layout: slightly tighter padding so each column stays readable */
+.products .product{padding:clamp(1.35rem,2vw,1.75rem)}
+.products .pricing li{grid-template-columns:5.2rem 1fr;gap:.75rem}
 .product{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,3vw,2.25rem);display:flex;flex-direction:column;position:relative;overflow:hidden;scroll-margin-top:90px}
 .product::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--accent)}
 .product.lb{--accent:var(--blue);--accent-soft:#EFF4FF}
 .product.rt{--accent:var(--emerald);--accent-soft:#ECFDF5}
+.product.sb{--accent:#4F46E5;--accent-soft:#EEF2FF}
 .product-top{display:flex;align-items:center;gap:1rem;margin-bottom:1.1rem}
 .product-top img{width:72px;height:72px;border-radius:17px}
 .product-top .platform{font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
@@ -184,8 +189,9 @@ details.faq .answer p:last-child{margin-bottom:0}
 @media (max-width:960px){
   .hero .wrap,.pd-hero .wrap{grid-template-columns:1fr;gap:2.5rem}
   .hero-stack{grid-template-columns:1fr 1fr}
-  .hero-chip:nth-child(2){margin-left:0}
+  .hero-chip:nth-child(2),.hero-chip:nth-child(3){margin-left:0}
   .products{grid-template-columns:1fr}
+  .products .pricing li{grid-template-columns:6.5rem 1fr;gap:1rem}
   .steps{grid-template-columns:1fr 1fr}
   .legal{grid-template-columns:1fr;gap:1.5rem}
   .toc{position:static;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;background:var(--surface)}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <linearGradient id="sbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <filter id="sbShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded Square Base (Matches RowToCal & LabelBench family) -->
+  <rect x="36" y="36" width="1128" height="1128" rx="240" fill="url(#sbBg)"/>
+  <rect x="46" y="46" width="1108" height="1108" rx="230" fill="none" stroke="#334155" stroke-width="10"/>
+
+  <!-- Main Structured Catalog / SKU Rule Card -->
+  <g filter="url(#sbShadow)">
+    <rect x="190" y="250" width="820" height="640" rx="64" fill="#FFFFFF"/>
+    <!-- Top Indigo Header Accent -->
+    <path d="M 190 314 C 190 278.7 218.7 250 254 250 L 946 250 C 981.3 250 1010 278.7 1010 314 L 1010 364 L 190 364 Z" fill="url(#indigoGrad)"/>
+    <!-- Three minimal window/rule dots in header -->
+    <circle cx="264" cy="307" r="18" fill="#A5B4FC"/>
+    <circle cx="322" cy="307" r="18" fill="#A5B4FC" opacity="0.7"/>
+    <circle cx="380" cy="307" r="18" fill="#A5B4FC" opacity="0.45"/>
+  </g>
+
+  <!-- Row 1: Primary Structured SKU Pattern (3 Connected Token Pills) -->
+  <!-- Token 1: Category (Indigo) -->
+  <rect x="256" y="438" width="176" height="96" rx="26" fill="#6366F1"/>
+  <rect x="292" y="476" width="104" height="20" rx="10" fill="#FFFFFF"/>
+
+  <!-- Dash 1 -->
+  <rect x="448" y="478" width="32" height="16" rx="8" fill="#94A3B8"/>
+
+  <!-- Token 2: Variant Option (Cyan) -->
+  <rect x="496" y="438" width="184" height="96" rx="26" fill="#06B6D4"/>
+  <rect x="534" y="476" width="108" height="20" rx="10" fill="#FFFFFF"/>
+
+  <!-- Dash 2 -->
+  <rect x="696" y="478" width="32" height="16" rx="8" fill="#94A3B8"/>
+
+  <!-- Token 3: Sequence Counter (Deep Slate) -->
+  <rect x="744" y="438" width="196" height="96" rx="26" fill="#0F172A"/>
+  <rect x="786" y="476" width="112" height="20" rx="10" fill="#E2E8F0"/>
+
+  <!-- Row 2: Secondary Generated Variant SKU Row -->
+  <rect x="256" y="584" width="176" height="78" rx="22" fill="#E0E7FF"/>
+  <rect x="292" y="615" width="104" height="16" rx="8" fill="#6366F1"/>
+
+  <rect x="448" y="616" width="32" height="14" rx="7" fill="#CBD5E1"/>
+
+  <rect x="496" y="584" width="184" height="78" rx="22" fill="#CFFAFE"/>
+  <rect x="534" y="615" width="108" height="16" rx="8" fill="#0891B2"/>
+
+  <rect x="696" y="616" width="32" height="14" rx="7" fill="#CBD5E1"/>
+
+  <rect x="744" y="584" width="196" height="78" rx="22" fill="#E2E8F0"/>
+  <rect x="786" y="615" width="112" height="16" rx="8" fill="#475569"/>
+
+  <!-- Row 3: Third Catalog Row (Subtle, shows bulk scale) -->
+  <rect x="256" y="712" width="176" height="78" rx="22" fill="#F1F5F9"/>
+  <rect x="292" y="743" width="104" height="16" rx="8" fill="#94A3B8"/>
+
+  <rect x="448" y="744" width="32" height="14" rx="7" fill="#E2E8F0"/>
+
+  <rect x="496" y="712" width="184" height="78" rx="22" fill="#F1F5F9"/>
+  <rect x="534" y="743" width="108" height="16" rx="8" fill="#94A3B8"/>
+
+  <!-- Bottom-Right Verified Zero-Duplicate Emerald Badge -->
+  <g filter="url(#sbShadow)">
+    <circle cx="916" cy="846" r="138" fill="#10B981"/>
+    <circle cx="916" cy="846" r="122" fill="none" stroke="#FFFFFF" stroke-width="14" opacity="0.28"/>
+    <path d="M 852 848 L 896 892 L 984 798" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

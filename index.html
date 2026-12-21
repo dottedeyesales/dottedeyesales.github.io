@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DottedEyeSales LLC | LabelBench &amp; RowToCal</title>
-<meta name="description" content="DottedEyeSales LLC builds focused, self-serve software: LabelBench, barcode and product label printing for Shopify, and RowToCal, Google Sheets to Google Calendar sync.">
+<title>DottedEyeSales LLC | LabelBench, SKUBench &amp; RowToCal</title>
+<meta name="description" content="DottedEyeSales LLC builds focused, self-serve software: LabelBench, barcode and product label printing for Shopify; SKUBench, SKU and barcode hygiene for Shopify; and RowToCal, Google Sheets to Google Calendar sync.">
 <meta name="theme-color" content="#0F172A">
 <link rel="canonical" href="https://dottedeyesales.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DottedEyeSales LLC">
 <meta property="og:title" content="DottedEyeSales LLC | LabelBench &amp; RowToCal">
-<meta property="og:description" content="DottedEyeSales LLC builds focused, self-serve software: LabelBench, barcode and product label printing for Shopify, and RowToCal, Google Sheets to Google Calendar sync.">
+<meta property="og:description" content="DottedEyeSales LLC builds focused, self-serve software: LabelBench, barcode and product label printing for Shopify; SKUBench, SKU and barcode hygiene for Shopify; and RowToCal, Google Sheets to Google Calendar sync.">
 <meta property="og:image" content="https://dottedeyesales.com/assets/apple-touch-icon.png">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -42,7 +42,7 @@
     <div>
       <p class="eyebrow">DottedEyeSales LLC</p>
       <h1>Small, focused tools that do one job properly.</h1>
-      <p class="lead">DottedEyeSales LLC builds self-serve software for e-commerce merchants and busy teams: <strong>LabelBench</strong> prints aligned barcode and SKU labels from Shopify Admin, and <strong>RowToCal</strong> turns schedules in Google Sheets into clean Google Calendar events.</p>
+      <p class="lead">DottedEyeSales LLC builds self-serve software for e-commerce merchants and busy teams: <strong>LabelBench</strong> prints aligned barcode and SKU labels from Shopify Admin, <strong>SKUBench</strong> generates clean SKUs and catches duplicates in Shopify Admin, and <strong>RowToCal</strong> turns schedules in Google Sheets into clean Google Calendar events.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#products">See the products</a>
         <a class="btn btn-secondary" href="/support">Get support</a>
@@ -50,6 +50,7 @@
     </div>
     <div class="hero-stack" aria-label="Products">
       <a class="hero-chip" href="/labelbench"><img src="/assets/labelbench-icon.svg" alt="LabelBench icon" width="64" height="64"><span><strong>LabelBench</strong><span>Barcode &amp; product labels for Shopify</span></span></a>
+      <a class="hero-chip" href="/skubench"><img src="/assets/skubench-icon.svg" alt="SKUBench icon" width="64" height="64"><span><strong>SKUBench</strong><span>Auto-SKU &amp; duplicate-SKU hygiene for Shopify</span></span></a>
       <a class="hero-chip" href="/rowtocal"><img src="/assets/rowtocal-icon.svg" alt="RowToCal icon" width="64" height="64"><span><strong>RowToCal</strong><span>Google Sheets to Google Calendar sync</span></span></a>
     </div>
   </div>
@@ -59,7 +60,7 @@
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Products</p>
-      <h2>Two utilities, built around real workflows</h2>
+      <h2>Three utilities, built around real workflows</h2>
       <p>Each product runs inside the platform you already use, asks only for the access it needs, and shows its pricing up front.</p>
     </div>
     <div class="products">
@@ -87,6 +88,32 @@
         </div>
         <span class="avail">Shopify App Store listing in preparation</span>
         <a class="more" href="/labelbench">More about LabelBench &rarr;</a>
+      </article>
+
+      <article class="product sb" id="skubench">
+        <div class="product-top">
+          <img src="/assets/skubench-icon.svg" alt="SKUBench icon" width="72" height="72">
+          <div><div class="platform">Shopify Admin app</div><h3>SKUBench</h3></div>
+        </div>
+        <p class="tagline">Auto-generate clean SKUs, catch duplicates &amp; roll back safely</p>
+        <p>An embedded Shopify Admin utility for merchants with blank, messy, or duplicate SKUs who want consistent, readable SKUs and internal tracking barcodes across every product and variant, with safety rails built into every click.</p>
+        <ul class="features">
+          <li><strong>Structured SKU rule builder.</strong> Build readable SKU formats from product type, vendor, title abbreviations, variant options, custom prefixes and suffixes, and sequential counters, for example <code>TEE-ACME-BLK-LG-001</code>.</li>
+          <li><strong>Fill blank SKUs only, by default.</strong> Existing warehouse and accounting codes stay untouched; overwriting existing values requires an explicit opt-in.</li>
+          <li><strong>Dry-run preview and CSV rollback.</strong> Compare every old and new SKU side by side before anything is written, with a pre-write CSV rollback snapshot saved before each batch.</li>
+          <li><strong>Catalog-wide duplicate SKU finder.</strong> Surface duplicate SKUs across products and variants and resolve collisions so picking, counts, and barcode printing stay error-free.</li>
+          <li><strong>Admin-only by design.</strong> Optional internal store and POS barcodes, with product scopes only (<code>read_products</code>, <code>write_products</code>), zero storefront scripts, and no access to customer personal data.</li>
+        </ul>
+        <div class="pricing">
+          <h4>Pricing</h4>
+          <ul>
+            <li><span>SKUBench</span><span>$5.99/month, unlimited</span></li>
+            <li><span>Free trial</span><span>14 days via Shopify Billing</span></li>
+            <li><span>Limits</span><span>No credit caps</span></li>
+          </ul>
+        </div>
+        <span class="avail">Shopify App Store listing in preparation</span>
+        <a class="more" href="/skubench">More about SKUBench &rarr;</a>
       </article>
 
       <article class="product rt" id="rowtocal">
@@ -135,7 +162,7 @@
   <div class="wrap">
     <div class="support-band">
       <div>
-        <h2>Need a hand with LabelBench or RowToCal?</h2>
+        <h2>Need a hand with LabelBench, SKUBench, or RowToCal?</h2>
         <p>Email <a href="mailto:support@dottedeyesales.com">support@dottedeyesales.com</a> and tell us which product you're using. Our support page lists what to include and answers common questions.</p>
         <a class="btn btn-light" href="mailto:support@dottedeyesales.com">Email support</a>
       </div>
@@ -160,6 +187,7 @@
         <h2>Products</h2>
         <ul>
           <li><a href="/labelbench">LabelBench for Shopify</a></li>
+          <li><a href="/skubench">SKUBench for Shopify</a></li>
           <li><a href="/rowtocal">RowToCal for Google Sheets</a></li>
         </ul>
       </div>

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support | DottedEyeSales LLC</title>
-<meta name="description" content="Get help with LabelBench and RowToCal from DottedEyeSales LLC at support@dottedeyesales.com, with FAQs for both products.">
+<meta name="description" content="Get help with LabelBench, SKUBench, and RowToCal from DottedEyeSales LLC at support@dottedeyesales.com, with FAQs for all three products.">
 <meta name="theme-color" content="#0F172A">
 <link rel="canonical" href="https://dottedeyesales.com/support">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DottedEyeSales LLC">
 <meta property="og:title" content="Support | DottedEyeSales LLC">
-<meta property="og:description" content="Get help with LabelBench and RowToCal from DottedEyeSales LLC at support@dottedeyesales.com, with FAQs for both products.">
+<meta property="og:description" content="Get help with LabelBench, SKUBench, and RowToCal from DottedEyeSales LLC at support@dottedeyesales.com, with FAQs for all three products.">
 <meta property="og:image" content="https://dottedeyesales.com/assets/apple-touch-icon.png">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -41,7 +41,7 @@
   <div class="wrap">
     <p class="eyebrow">Support</p>
     <h1>How can we help?</h1>
-    <p class="lead">Support for LabelBench and RowToCal is handled directly by DottedEyeSales LLC by email. Write to us and include the details below so we can help on the first reply.</p>
+    <p class="lead">Support for LabelBench, SKUBench, and RowToCal is handled directly by DottedEyeSales LLC by email. Write to us and include the details below so we can help on the first reply.</p>
   </div>
 </section>
 
@@ -56,8 +56,9 @@
     <div class="card">
       <h2>What to include</h2>
       <ul class="checklist">
-        <li><strong>Which product</strong> you're using: LabelBench or RowToCal.</li>
+        <li><strong>Which product</strong> you're using: LabelBench, SKUBench, or RowToCal.</li>
         <li><strong>For LabelBench:</strong> your shop's <code>myshopify.com</code> domain, the label preset (Avery 5167 or a thermal roll size), your printer model, and a photo or PDF of the output if labels print misaligned.</li>
+        <li><strong>For SKUBench:</strong> your shop's <code>myshopify.com</code> domain, the SKU rule or template you used, whether the batch was set to fill blank SKUs only, and the dry-run preview or duplicate SKU results. Attach the pre-write CSV rollback snapshot if a batch needs to be reviewed.</li>
         <li><strong>For RowToCal:</strong> whether you're on Free or Pro, the column mapping you chose, and the dry-run preview counts (Create, Update, Skip, Delete, Errors) or the row-level error shown.</li>
         <li><strong>What you expected</strong> and what happened instead. Please don't send passwords or full payment card details.</li>
       </ul>
@@ -101,6 +102,50 @@
       <details class="faq">
         <summary>How much does LabelBench cost, and how do I cancel?</summary>
         <div class="answer"><p>LabelBench is $7.99/month for unlimited labels, with a 14-day free trial billed through Shopify Billing. You can cancel anytime by uninstalling the app before the trial ends or before the next billing cycle, which stops future recurring charges under Shopify's billing rules. See the <a href="/terms">Terms of Service</a> for the refund policy.</p></div>
+      </details>
+    </div>
+
+    <div class="faq-group" id="skubench">
+      <div class="product-top">
+        <img src="/assets/skubench-icon.svg" alt="SKUBench icon" width="52" height="52">
+        <h2>SKUBench FAQ</h2>
+      </div>
+
+      <details class="faq" open>
+        <summary>How do I build a SKU rule?</summary>
+        <div class="answer"><p>Combine the building blocks you want in the rule builder: product type, vendor, title abbreviations, variant options such as color, size, or material, custom prefixes and suffixes, and a sequential counter. Templates follow patterns like <code>{TYPE}-{VENDOR}-{OPT1}-{OPT2}-{SEQ}</code>, which produces SKUs such as <code>TEE-ACME-BLK-LG-001</code>.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Will SKUBench overwrite SKUs I already use?</summary>
+        <div class="answer"><p>Not unless you tell it to. By default SKUBench fills only empty SKU or barcode fields, so existing warehouse and accounting codes stay untouched. Replacing existing values requires ticking an explicit opt-in checkbox, and you still review the dry-run preview before anything is written.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Can I see the changes before they are applied?</summary>
+        <div class="answer"><p>Yes. Every batch starts with a dry-run preview that shows each current and proposed SKU side by side, and nothing is written to Shopify until you approve it. Before each batch runs, SKUBench also saves a pre-write CSV rollback snapshot.</p></div>
+      </details>
+      <details class="faq">
+        <summary>How do I undo a SKUBench batch?</summary>
+        <div class="answer"><p>Use the pre-write CSV rollback snapshot that SKUBench saves before each batch. It records the SKU and barcode values as they were before the update, so you can restore them. Keep your snapshots somewhere safe in case you need them later.</p></div>
+      </details>
+      <details class="faq">
+        <summary>How do I find duplicate SKUs in my store?</summary>
+        <div class="answer"><p>Run the duplicate SKU finder, which scans your whole catalog and lists products and variants that share the same SKU. Resolve the collisions from there, then review the dry-run preview before applying the fix.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Are the barcodes SKUBench generates valid retail UPCs?</summary>
+        <div class="answer"><p>No. The optional sequential barcodes are designed for internal store, warehouse, and POS tracking, not as GS1-registered retail UPCs. If you sell through channels that require GS1-registered identifiers, use those identifiers instead.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Does SKUBench change my storefront or read customer data?</summary>
+        <div class="answer"><p>No. It runs embedded in Shopify Admin with zero storefront scripts and zero theme edits. It uses product scopes only (<code>read_products</code> and <code>write_products</code>) and does not request access to customer personal data, orders, or checkout data.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Does SKUBench work with LabelBench?</summary>
+        <div class="answer"><p>Yes. Once your SKUs and internal barcodes are clean and unique, <a href="/labelbench">LabelBench</a> can print them as aligned Avery 5167 or thermal roll barcode labels.</p></div>
+      </details>
+      <details class="faq">
+        <summary>How much does SKUBench cost, and how do I cancel?</summary>
+        <div class="answer"><p>SKUBench is $5.99/month for unlimited products, unlimited SKU rules, the duplicate auditor, and CSV rollback snapshots, with no credit caps. It includes a 14-day free trial billed through Shopify Billing. You can cancel anytime by uninstalling the app before the trial ends or before the next billing cycle, which stops future recurring charges under Shopify's billing rules. See the <a href="/terms">Terms of Service</a> for the refund policy.</p></div>
       </details>
     </div>
 
@@ -166,6 +211,7 @@
         <h2>Products</h2>
         <ul>
           <li><a href="/labelbench">LabelBench for Shopify</a></li>
+          <li><a href="/skubench">SKUBench for Shopify</a></li>
           <li><a href="/rowtocal">RowToCal for Google Sheets</a></li>
         </ul>
       </div>
